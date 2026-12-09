@@ -136,6 +136,17 @@ A one-stop destination for **handy online utilities** — convert, analyze, gene
 
 <br/>
 
+### 🖼️ BulkPicTools — Bulk Image Tools with Local AI
+
+| | |
+|---|---|
+| 🌐 **Website** | [bulkpictools.com](https://bulkpictools.com) |
+| 💡 **Best For** | Designers, developers, creators preparing image assets |
+| ✅ **Top Features** | 90+ tools · Batch resize/convert/compress · Tool chaining · Local AI · No sign-up |
+| 💰 **Pricing** | Free tools; paid scene access available |
+
+> **BulkPicTools** is a privacy-first browser workspace with 90+ free image tools. Process image batches locally, pass results between tools, and use on-device AI without uploading images to a server.
+
 ---
 
 ## 👨‍👩‍👧 Family Tools
