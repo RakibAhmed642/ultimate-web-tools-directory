@@ -138,6 +138,17 @@ A one-stop destination for **handy online utilities** — convert, analyze, gene
 
 ---
 
+### LobbyClip photo layout - Two-photo casting-board PNG
+
+| | |
+|---|---|
+| Website | [LobbyClip photo layout](https://www.lobbyclip.com/#studio) |
+| Best For | People arranging a pair of photos before making a creative clip |
+| Top Features | Two-photo preview; browser-local composition; branded PNG download |
+| Pricing | Free photo-layout preview and branded PNG; separate AI video generation uses paid one-time credits from $4.99. |
+
+---
+
 ## 👨‍👩‍👧 Family Tools
 
 > **Keywords:** family organizer app · household management tool · family planner online · shared family calendar · family task manager · best family app 2025 · family sync app · free family organization tool
